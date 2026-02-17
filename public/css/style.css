@@ -1,0 +1,418 @@
+/* =========================
+   Global Reset
+========================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #4e73df, #1cc88a);
+  min-height: 100vh;
+  color: #333;
+}
+
+/* =========================
+   Navbar
+========================= */
+.navbar {
+  background: #ffffff;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.navbar h1 {
+  color: #4e73df;
+  font-size: 22px;
+}
+
+.navbar a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover,
+.navbar a.active {
+  color: #4e73df;
+}
+
+/* =========================
+   Auth Container (Login/Register)
+========================= */
+/* =========================
+   Auth Wrapper
+========================= */
+.auth-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Auth Card */
+.container {
+  width: 100%;
+  max-width: 420px;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border-radius: 18px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+  text-align: center;
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.container h2 {
+  color: #4e73df;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+/* Input Group */
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 14px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+.input-group input:focus {
+  border-color: #4e73df;
+  box-shadow: 0 0 0 3px rgba(78, 115, 223, 0.2);
+  outline: none;
+}
+
+/* Login Button */
+.login-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(90deg, #4e73df, #2e59d9);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(46, 89, 217, 0.3);
+}
+
+/* Footer */
+.auth-footer {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.auth-footer a {
+  text-decoration: none;
+  color: #1cc88a;
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* =========================
+   Forms
+========================= */
+input,
+select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: 0.3s;
+}
+
+input:focus,
+select:focus {
+  border-color: #4e73df;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(78, 115, 223, 0.2);
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  background: #4e73df;
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #2e59d9;
+}
+
+.link {
+  display: block;
+  margin-top: 15px;
+  text-decoration: none;
+  color: #1cc88a;
+  font-weight: 500;
+}
+
+/* =========================
+   Dashboard
+========================= */
+.dashboard {
+  padding: 40px;
+  text-align: center;
+}
+
+.dashboard h2 {
+  margin-bottom: 20px;
+  color: white;
+}
+
+.dashboard a {
+  display: inline-block;
+  margin: 10px;
+  padding: 12px 25px;
+  background: white;
+  border-radius: 8px;
+  text-decoration: none;
+  color: #4e73df;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.dashboard a:hover {
+  background: #f8f9fc;
+}
+
+/* =========================
+   Generic Cards
+========================= */
+.form-card,
+.add-card,
+.update-card,
+.report-card,
+.membership-card {
+  max-width: 700px;
+  margin: 60px auto;
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.membership-card {
+  max-width: 900px;
+  text-align: center;
+}
+
+.form-card h2,
+.add-card h2,
+.update-card h2,
+.report-card h2,
+.membership-card h2 {
+  margin-bottom: 25px;
+  color: #4e73df;
+  text-align: center;
+}
+
+/* =========================
+   Form Groups
+========================= */
+.form-group {
+  margin-bottom: 25px;
+}
+
+.group-title {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+/* =========================
+   Radio Buttons
+========================= */
+.radio-group {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.radio-group label {
+  background: #f8f9fc;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.radio-group label:hover {
+  background: #e2e6f5;
+}
+
+/* =========================
+   Buttons Variants
+========================= */
+.add-btn {
+  background: #4e73df;
+}
+
+.add-btn:hover {
+  background: #2e59d9;
+}
+
+.update-btn {
+  background: #1cc88a;
+}
+
+.update-btn:hover {
+  background: #17a673;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 10px 20px;
+  background: #858796;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.back-btn:hover {
+  background: #6c757d;
+}
+
+/* =========================
+   Modern Table
+========================= */
+.modern-table,
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.modern-table thead,
+table th {
+  background: #4e73df;
+  color: white;
+}
+
+th,
+td {
+  padding: 14px;
+  text-align: center;
+}
+
+tbody tr {
+  border-bottom: 1px solid #eee;
+  transition: 0.3s;
+}
+
+tbody tr:hover {
+  background: #f8f9fc;
+}
+
+/* =========================
+   Status Badges
+========================= */
+.status {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.status.active {
+  background: #d4edda;
+  color: #155724;
+}
+
+.status.cancelled,
+.status.expired {
+  background: #f8d7da;
+  color: #721c24;
+}
+
+/* =========================
+   Report Sections
+========================= */
+.section {
+  margin-bottom: 40px;
+}
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.badge {
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: bold;
+  color: white;
+}
+
+.active-badge {
+  background-color: #1cc88a;
+}
+
+.expired-badge {
+  background-color: #e74a3b;
+}
+
+.empty {
+  margin-top: 15px;
+  color: #777;
+  font-style: italic;
+}
+
+.back-link {
+  text-align: right;
+}
+
+.back-link a {
+  text-decoration: none;
+  color: #4e73df;
+  font-weight: 500;
+}

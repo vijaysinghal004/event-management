@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h1>Event Management System</h1>
+  <div>
+    <a href="/dashboard">Home</a>
+    <a href="/report">Reports</a>
+    <a href="/logout">Logout</a>
+  </div>
+</div>
+
+<div class="membership-card">
+  <h2>Membership List</h2>
+
+  <table class="modern-table">
+    <thead>
+      <tr>
+        <th>Number</th>
+        <th>Name</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <% memberships.forEach(m => { %>
+        <tr>
+          <td><%= m.membershipNumber %></td>
+          <td><%= m.name %></td>
+
+          <td>
+            <% if(m.status === "active") { %>
+              <span class="status active">Active</span>
+            <% } else { %>
+              <span class="status cancelled">Cancelled</span>
+            <% } %>
+          </td>
+
+          <td>
+            <a class="btn-update" href="/update-membership/<%= m._id %>">
+              Update
+            </a>
+          </td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+
+  <a href="/dashboard" class="back-btn">Back to Dashboard</a>
+</div>
+
+</body>
+
+</html>

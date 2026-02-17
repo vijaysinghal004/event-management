@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="navbar">
+  <h1>Event Management System</h1>
+  <div>
+    <a href="/dashboard">Home</a>
+    <a href="/report">Reports</a>
+    <a href="/logout">Logout</a>
+  </div>
+</div>
+
+<div class="dashboard">
+  <h2>Welcome <%= user.name %></h2>
+
+  <a href="/memberships">View Memberships</a>
+
+  <% if(user.role === "admin") { %>
+    <a href="/add-membership">Add Membership</a>
+  <% } %>
+</div>
+
+</body>
+</html>

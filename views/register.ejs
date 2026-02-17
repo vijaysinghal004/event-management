@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register | Event Management</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+  <div class="auth-wrapper">
+
+    <div class="container">
+      <h2>Create Account 🚀</h2>
+      <p class="subtitle">Join the Event Management System</p>
+
+      <form action="/register" method="POST">
+
+        <div class="input-group">
+          <input type="text" name="name" placeholder="Full Name" required />
+        </div>
+
+        <div class="input-group">
+          <input type="email" name="email" placeholder="Email Address" required />
+        </div>
+
+        <div class="input-group">
+          <input type="password" name="password" placeholder="Password" required />
+        </div>
+
+        <div class="input-group">
+          <select name="role">
+            <option value="user">User</option>
+            <option value="admin">Admin</option>
+          </select>
+        </div>
+
+        <button type="submit" class="register-btn">Register</button>
+
+      </form>
+
+      <div class="auth-footer">
+        <span>Already have an account?</span>
+        <a href="/">Login</a>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

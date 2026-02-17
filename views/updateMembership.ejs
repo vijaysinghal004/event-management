@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+<div class="navbar">
+  <h1>Event Management System</h1>
+  <div>
+    <a href="/dashboard">Home</a>
+    <a href="/report">Reports</a>
+    <a href="/logout">Logout</a>
+  </div>
+</div>
+
+<div class="update-card">
+  <h2>Update Membership</h2>
+
+  <p class="membership-number">
+    Membership No: <strong><%= membership.membershipNumber %></strong>
+  </p>
+
+  <form action="/update-membership/<%= membership._id %>" method="POST">
+
+    <!-- Action Section -->
+    <div class="form-group">
+      <label class="group-title">Action</label>
+
+      <div class="radio-group">
+        <label>
+          <input type="radio" name="action" value="extend" checked />
+          Extend
+        </label>
+
+        <label>
+          <input type="radio" name="action" value="cancel" />
+          Cancel
+        </label>
+      </div>
+    </div>
+
+    <!-- Duration Section -->
+    <div class="form-group">
+      <label class="group-title">Extension Duration</label>
+
+      <div class="radio-group">
+        <label>
+          <input type="radio" name="duration" value="6" checked />
+          6 Months
+        </label>
+
+        <label>
+          <input type="radio" name="duration" value="12" />
+          1 Year
+        </label>
+
+        <label>
+          <input type="radio" name="duration" value="24" />
+          2 Years
+        </label>
+      </div>
+    </div>
+
+    <button type="submit" class="update-btn">Update Membership</button>
+
+  </form>
+</div>
+
+</body>
+
+</html>

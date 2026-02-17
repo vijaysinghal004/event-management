@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Membership Report</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+    <h1>Event Management System</h1>
+    <div class="nav-links">
+      <a href="/dashboard">Home</a>
+      <a href="/report" class="active">Reports</a>
+      <a href="/logout">Logout</a>
+    </div>
+  </div>
+
+  <!-- Report Container -->
+  <div class="report-container">
+
+    <div class="report-card">
+      <h2>Membership Report</h2>
+
+      <!-- Active Memberships -->
+      <div class="section">
+        <div class="section-header">
+          <h3>Active Memberships</h3>
+          <span class="badge active-badge"><%= active.length %></span>
+        </div>
+
+        <% if (active.length === 0) { %>
+          <p class="empty">No active memberships found.</p>
+        <% } else { %>
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Membership Number</th>
+              </tr>
+            </thead>
+            <tbody>
+              <% active.forEach((m, index) => { %>
+                <tr>
+                  <td><%= index + 1 %></td>
+                  <td><%= m.membershipNumber %></td>
+                </tr>
+              <% }) %>
+            </tbody>
+          </table>
+        <% } %>
+      </div>
+
+      <!-- Expired Memberships -->
+      <div class="section">
+        <div class="section-header">
+          <h3>Expired Memberships</h3>
+          <span class="badge expired-badge"><%= expired.length %></span>
+        </div>
+
+        <% if (expired.length === 0) { %>
+          <p class="empty">No expired memberships found.</p>
+        <% } else { %>
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Membership Number</th>
+              </tr>
+            </thead>
+            <tbody>
+              <% expired.forEach((m, index) => { %>
+                <tr>
+                  <td><%= index + 1 %></td>
+                  <td><%= m.membershipNumber %></td>
+                </tr>
+              <% }) %>
+            </tbody>
+          </table>
+        <% } %>
+      </div>
+
+      <div class="back-link">
+        <a href="/dashboard">← Back to Dashboard</a>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+</html>

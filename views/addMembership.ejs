@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+
+<div class="navbar">
+  <h1>Event Management System</h1>
+  <div>
+    <a href="/dashboard">Home</a>
+    <a href="/report">Reports</a>
+    <a href="/logout">Logout</a>
+  </div>
+</div>
+
+<div class="add-card">
+  <h2>Add Membership</h2>
+
+  <form action="/add-membership" method="POST">
+
+    <!-- Name Field -->
+    <div class="form-group">
+      <label class="group-title">Member Name</label>
+      <input type="text" name="name" placeholder="Enter member name" required />
+    </div>
+
+    <!-- Duration Field -->
+    <div class="form-group">
+      <label class="group-title">Select Duration</label>
+
+      <div class="radio-group">
+        <label>
+          <input type="radio" name="duration" value="6" checked />
+          6 Months
+        </label>
+
+        <label>
+          <input type="radio" name="duration" value="12" />
+          1 Year
+        </label>
+
+        <label>
+          <input type="radio" name="duration" value="24" />
+          2 Years
+        </label>
+      </div>
+    </div>
+
+    <button type="submit" class="add-btn">Add Membership</button>
+
+  </form>
+</div>
+
+</body>
+
+
+</html>
